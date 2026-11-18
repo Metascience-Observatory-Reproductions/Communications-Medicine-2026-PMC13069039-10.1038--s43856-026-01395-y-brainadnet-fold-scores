@@ -11,6 +11,10 @@
 
 Barman J., Yusuf M., Kumar S., Gandhi T. K. "Enhancing depression diagnosis with augmented brain signal driven decorrelated graph neural networks." *Communications Medicine* 2026; 6: 211. [doi:10.1038/s43856-026-01395-y](https://doi.org/10.1038/s43856-026-01395-y) · [Europe PMC](https://europepmc.org/article/PMC/PMC13069039). Affiliation in the XML: Indian Institute of Technology.
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The article's Supplementary data file (`43856_2026_1395_MOESM2_ESM.xlsx`) holds one "Source Data" sheet per figure. Each row is one model, atlas or condition, with the score of every cross-validation fold plus a stated mean. `PMC13069039-brainadnet-fold-scores.csv` transcribes all 2,583 fold scores with their cell addresses and stated means.
@@ -353,7 +357,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "Jyotismita Barman is supported by the Tata Consultancy Services Research Scholar Program (TCS-RSP), and Sandeep Kumar is supported by the CRG Government of India (RP04820G)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
